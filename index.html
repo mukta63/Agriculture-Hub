@@ -1,0 +1,297 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Agricultural Information Hub</title>
+        <link rel="stylesheet" href="src/output.css">
+       
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    </head>
+
+    <body class="font-sans text-gray-800">
+        <!-- Navbar -->
+        <nav class="bg-green-700 fixed w-full z-50 shadow-md">
+            <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
+                <!-- Logo -->
+                <a href="#" class="text-white font-bold text-xl flex items-center">
+                    <i class="fas fa-seedling mr-2"></i> AgriHub
+                </a>
+
+                <!-- Hamburger button (mobile) -->
+                <button id="menu-btn" class="md:hidden text-white text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <!-- Menu Items -->
+                <ul id="menu"
+                    class="hidden md:flex flex-col md:flex-row absolute md:static bg-green-700 md:bg-transparent top-14 left-0 w-full md:w-auto space-y-4 md:space-y-0 md:space-x-8 text-white px-6 md:px-0 py-4 md:py-0 shadow-md md:shadow-none">
+                    <li><a class='hover:text-gray-200' href='#'>Home</a></li>
+                    <li>
+                        <a class='hover:text-gray-200' href='farming.html'>Farming Guides</a>
+                    </li>
+                    <li>
+                        <a class='hover:text-gray-200' href='cropDetails.html'>Crop Details</a>
+                    </li>
+                    <li>
+                        <a class='hover:text-gray-200' href='pestControl.html'>Pest Control</a>
+                    </li>
+                    <li>
+                        <a class='hover:text-gray-200' href='contact.html'>Contact Experts</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero -->
+        <section id="home"
+            class="relative h-[80vh] flex items-center justify-center text-center text-white bg-cover bg-center" style="
+        background-image: url('https://bbi-strapi.s3.us-east-2.amazonaws.com/medium_Aerial_Green_Field_87ad910bbb.jpg');
+      ">
+            <div class="absolute inset-0 bg-black/50"></div>
+            <div class="relative z-10">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                    Agricultural Information Hub
+                </h1>
+                <p class="text-lg md:text-xl mb-6">
+                    Your comprehensive resource for farming guides, crop info, pest
+                    control, and expert advice.
+                </p>
+                <a href="#guides"
+                    class="bg-green-600 hover:bg-green-800 text-white px-6 py-3 rounded-lg font-semibold">Explore
+                    Resources</a>
+            </div>
+        </section>
+
+        <!-- Farming Guides -->
+        <section id="guides" class="py-16 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-6">
+                <h2 class="text-3xl font-bold text-green-700 border-b-4 border-green-500 inline-block mb-10">
+                    Farming Guides
+                </h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Card -->
+                    <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+                        <img src="image/Organic.png" class="h-56 w-full object-cover" />
+                        <div class="p-5">
+                            <h5 class="text-xl font-semibold mb-2">
+                                Organic Farming Practices
+                            </h5>
+                            <p class="mb-4">
+                                Learn sustainable farming without synthetic pesticides and
+                                fertilizers.
+                            </p>
+                            <a href="#" class="text-green-700 font-medium hover:underline">Read Guide</a>
+                        </div>
+                    </div>
+                    <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+                        <img src="image/Efficient.png" class="h-56 w-full object-cover" />
+                        <div class="p-5">
+                            <h5 class="text-xl font-semibold mb-2">
+                                Efficient Irrigation Techniques
+                            </h5>
+                            <p class="mb-4">
+                                Maximize water usage with modern irrigation methods.
+                            </p>
+                            <a href="#" class="text-green-700 font-medium hover:underline">Read Guide</a>
+                        </div>
+                    </div>
+                    <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+                        <img src="image/Soil.png" class="h-56 w-full object-cover" />
+                        <div class="p-5">
+                            <h5 class="text-xl font-semibold mb-2">
+                                Soil Preparation & Management
+                            </h5>
+                            <p class="mb-4">
+                                Steps for preparing soil and maintaining its fertility.
+                            </p>
+                            <a href="#" class="text-green-700 font-medium hover:underline">Read Guide</a>
+                        </div>
+                    </div>
+                    <div class="bg-white shadow-lg rounded-lg overflow-hidden">
+                        <img src="image/Harvesting.png" class="h-56 w-full object-cover" />
+                        <div class="p-5">
+                            <h5 class="text-xl font-semibold mb-2">
+                                Harvesting & Post-Harvest
+                            </h5>
+                            <p class="mb-4">
+                                Best practices for harvesting crops and storage techniques.
+                            </p>
+                            <a href="#" class="text-green-700 font-medium hover:underline">Read Guide</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Crops -->
+        <section id="crops" class="py-16">
+            <div class="max-w-7xl mx-auto px-6">
+                <h2 class="text-3xl font-bold text-green-700 border-b-4 border-green-500 inline-block mb-10">
+                    Crop Information
+                </h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Crop card -->
+                    <div class="bg-white shadow-md rounded-lg overflow-hidden">
+                        <img src="image/Rice.png" class="h-48 w-full object-cover" />
+                        <div class="p-5">
+                            <h5 class="font-semibold text-lg">Rice</h5>
+                            <p><strong>Varieties:</strong> Basmati, Jasmine</p>
+                            <p><strong>Soil:</strong> Clayey loam</p>
+                            <p><strong>Harvest:</strong> 3-6 months</p>
+                        </div>
+                    </div>
+                    <div class="bg-white shadow-md rounded-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1574856344991-aaa31b6f4ce3?auto=format&fit=crop&w=1470&q=80"
+                            class="h-48 w-full object-cover" />
+                        <div class="p-5">
+                            <h5 class="font-semibold text-lg">Tomato</h5>
+                            <p><strong>Varieties:</strong> Cherry, Roma</p>
+                            <p><strong>Soil:</strong> Well-drained loamy</p>
+                            <p><strong>Harvest:</strong> 60-100 days</p>
+                        </div>
+                    </div>
+                    <div class="bg-white shadow-md rounded-lg overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=1470&q=80"
+                            class="h-48 w-full object-cover" />
+                        <div class="p-5">
+                            <h5 class="font-semibold text-lg">Corn</h5>
+                            <p><strong>Varieties:</strong> Sweet corn, Popcorn</p>
+                            <p><strong>Soil:</strong> Fertile well-drained</p>
+                            <p><strong>Harvest:</strong> 60-100 days</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pest Control -->
+        <section id="pest-control" class="py-16 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-6">
+                <h2 class="text-3xl font-bold text-green-700 border-b-4 border-green-500 inline-block mb-10">
+                    Pest Control Strategies
+                </h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white shadow-lg rounded-lg p-6">
+                        <h5 class="text-xl font-semibold mb-4">
+                            Integrated Pest Management (IPM)
+                        </h5>
+                        <ul class="list-disc ml-6 space-y-2 text-gray-700">
+                            <li>Monitoring & early detection</li>
+                            <li>Biological controls (ladybugs, etc.)</li>
+                            <li>Cultural practices (crop rotation)</li>
+                            <li>Targeted pesticide as last resort</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white shadow-lg rounded-lg p-6">
+                        <h5 class="text-xl font-semibold mb-4">
+                            Common Agricultural Pests
+                        </h5>
+                        <table class="w-full text-left border">
+                            <thead class="bg-green-600 text-white">
+                                <tr>
+                                    <th class="px-3 py-2">Pest</th>
+                                    <th class="px-3 py-2">Crops</th>
+                                    <th class="px-3 py-2">Control</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border">
+                                    <td class="px-3 py-2">Aphids</td>
+                                    <td class="px-3 py-2">Vegetables</td>
+                                    <td class="px-3 py-2">Neem oil, ladybugs</td>
+                                </tr>
+                                <tr class="border">
+                                    <td class="px-3 py-2">Corn Borer</td>
+                                    <td class="px-3 py-2">Corn</td>
+                                    <td class="px-3 py-2">Bt spray, rotation</td>
+                                </tr>
+                                <tr class="border">
+                                    <td class="px-3 py-2">Rice Blast</td>
+                                    <td class="px-3 py-2">Rice</td>
+                                    <td class="px-3 py-2">Resistant varieties</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+      
+
+        <!-- Footer -->
+        <footer class="bg-green-900 text-white py-12">
+            <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-4 gap-8">
+                <div>
+                    <h5 class="font-bold text-xl mb-3 flex items-center">
+                        <i class="fas fa-seedling mr-2"></i> AgriHub
+                    </h5>
+                    <span id="time" class="text-2xl font-bold text-black"></span>
+                    <span id="date" class="text-2xl font-bold text-black"></span>
+                    <p>
+                        Your resource for all agricultural information & expert guidance.
+                    </p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#"><i class="fab fa-facebook text-2xl"></i></a>
+                        <a href="#"><i class="fab fa-twitter text-2xl"></i></a>
+                        <a href="#"><i class="fab fa-instagram text-2xl"></i></a>
+                        <a href="#"><i class="fab fa-youtube text-2xl"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-3">Quick Links</h5>
+                    <ul class="space-y-2">
+                        <li><a href="/" class="hover:underline">Home</a></li>
+                        <li>
+                            <a href="farming.html" class="hover:underline">Farming Guides</a>
+                        </li>
+                        <li><a href="cropDetails.html" class="hover:underline">Crop Details</a></li>
+                        <li>
+                            <a href="pestControl.html" class="hover:underline">Pest Control</a>
+                        </li>
+                        <li><a href="contact.html" class="hover:underline">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-3">Resources</h5>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:underline">Seasonal Planting</a></li>
+                        <li><a href="#" class="hover:underline">Soil Testing</a></li>
+                        <li><a href="#" class="hover:underline">Market Prices</a></li>
+                        <li><a href="#" class="hover:underline">Govt Schemes</a></li>
+                        <li><a href="#" class="hover:underline">Weather</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-bold mb-3">Newsletter</h5>
+                    <p>Get latest farming tips</p>
+                    <div class="flex mt-3">
+                        <input type="email" placeholder="Your email" class="p-3 rounded-l-lg w-full text-black" />
+                        <button class="bg-green-600 px-4 rounded-r-lg">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-10 border-t border-green-700 pt-6">
+                <p>&copy; 2025 Agricultural Information Hub. All rights reserved.</p>
+            </div>
+        </footer>
+        <script src="./js/Script.js"></script>
+    </body>
+
+    </html>
+
+
+<!-- setInterval(() => {
+      const d = new Date();
+      document.getElementById("time").innerHTML = d.toLocaleTimeString();
+      document.getElementById("date").innerHTML = d.toDateString();
+    }, 1000); -->
+
+    <!-- --------------- Home-------------- -->
+
+</body>
+
+</html>
